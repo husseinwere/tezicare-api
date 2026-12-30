@@ -26,7 +26,7 @@ RUN groupadd -g $GID appgroup && \
 USER appuser
 
 # Set working directory to the app directory
-WORKDIR /var/www/tezicare-api.tezi.co.ke
+WORKDIR /var/www/care-api.tezibusiness.com
 
 # Copy custom php.ini configuration file
 COPY ./docker/php/php.ini /usr/local/etc/php/php.ini

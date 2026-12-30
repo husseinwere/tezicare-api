@@ -892,11 +892,11 @@ class PatientSessionController extends Controller
                 </table>
             ";
 
-            $relativePathLogo = str_replace('http://tezicare-api.tezi.co.ke/storage/', '', $patientSession->hospital->logo);
-            $logo = '/var/www/tezicare-api.tezi.co.ke/storage/app/public/' . $relativePathLogo;
+            $relativePathLogo = str_replace('http://care-api.tezibusiness.com/storage/', '', $patientSession->hospital->logo);
+            $logo = '/var/www/care-api.tezibusiness.com/storage/app/public/' . $relativePathLogo;
 
-            $relativePathStamp = str_replace('http://tezicare-api.tezi.co.ke/storage/', '', $patientSession->hospital->stamp);
-            $stamp = '/var/www/tezicare-api.tezi.co.ke/storage/app/public/' . $relativePathStamp;
+            $relativePathStamp = str_replace('http://care-api.tezibusiness.com/storage/', '', $patientSession->hospital->stamp);
+            $stamp = '/var/www/care-api.tezibusiness.com/storage/app/public/' . $relativePathStamp;
 
             $variables = [
                 'hospital_name' => $patientSession->hospital->name,
@@ -1162,11 +1162,11 @@ class PatientSessionController extends Controller
                 </table>
             ";
 
-            $relativePathLogo = str_replace('http://tezicare-api.tezi.co.ke/storage/', '', $patientSession->hospital->logo);
-            $logo = '/var/www/tezicare-api.tezi.co.ke/storage/app/public/' . $relativePathLogo;
+            $relativePathLogo = str_replace('http://care-api.tezibusiness.com/storage/', '', $patientSession->hospital->logo);
+            $logo = '/var/www/care-api.tezibusiness.com/storage/app/public/' . $relativePathLogo;
 
-            $relativePathStamp = str_replace('http://tezicare-api.tezi.co.ke/storage/', '', $patientSession->hospital->stamp);
-            $stamp = '/var/www/tezicare-api.tezi.co.ke/storage/app/public/' . $relativePathStamp;
+            $relativePathStamp = str_replace('http://care-api.tezibusiness.com/storage/', '', $patientSession->hospital->stamp);
+            $stamp = '/var/www/care-api.tezibusiness.com/storage/app/public/' . $relativePathStamp;
 
             $variables = [
                 'hospital_name' => $patientSession->hospital->name,
@@ -1274,11 +1274,11 @@ class PatientSessionController extends Controller
                 ";
             }
 
-            $relativePathLogo = str_replace('http://tezicare-api.tezi.co.ke/storage/', '', $patientSession->hospital->logo);
-            $logo = '/var/www/tezicare-api.tezi.co.ke/storage/app/public/' . $relativePathLogo;
+            $relativePathLogo = str_replace('http://care-api.tezibusiness.com/storage/', '', $patientSession->hospital->logo);
+            $logo = '/var/www/care-api.tezibusiness.com/storage/app/public/' . $relativePathLogo;
 
-            $relativePathStamp = str_replace('http://tezicare-api.tezi.co.ke/storage/', '', $patientSession->hospital->stamp);
-            $stamp = '/var/www/tezicare-api.tezi.co.ke/storage/app/public/' . $relativePathStamp;
+            $relativePathStamp = str_replace('http://care-api.tezibusiness.com/storage/', '', $patientSession->hospital->stamp);
+            $stamp = '/var/www/care-api.tezibusiness.com/storage/app/public/' . $relativePathStamp;
 
             $variables = [
                 'hospital_name' => $patientSession->hospital->name,
@@ -1368,11 +1368,11 @@ class PatientSessionController extends Controller
                 ";
             }
 
-            $relativePathLogo = str_replace('http://tezicare-api.tezi.co.ke/storage/', '', $patientSession->hospital->logo);
-            $logo = '/var/www/tezicare-api.tezi.co.ke/storage/app/public/' . $relativePathLogo;
+            $relativePathLogo = str_replace('http://care-api.tezibusiness.com/storage/', '', $patientSession->hospital->logo);
+            $logo = '/var/www/care-api.tezibusiness.com/storage/app/public/' . $relativePathLogo;
 
-            $relativePathStamp = str_replace('http://tezicare-api.tezi.co.ke/storage/', '', $patientSession->hospital->stamp);
-            $stamp = '/var/www/tezicare-api.tezi.co.ke/storage/app/public/' . $relativePathStamp;
+            $relativePathStamp = str_replace('http://care-api.tezibusiness.com/storage/', '', $patientSession->hospital->stamp);
+            $stamp = '/var/www/care-api.tezibusiness.com/storage/app/public/' . $relativePathStamp;
 
             $variables = [
                 'hospital_name' => $patientSession->hospital->name,
