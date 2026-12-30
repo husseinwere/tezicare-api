@@ -4,10 +4,10 @@ services:
       context: .
       dockerfile: Dockerfile
     container_name: tezicare-app
-    working_dir: /var/www/tezicare-api.tezi.co.ke
+    working_dir: /var/www/care-api.tezibusiness.com
     user: "${UID}:${GID}"
     volumes:
-      - .:/var/www/tezicare-api.tezi.co.ke
+      - .:/var/www/care-api.tezibusiness.com
     depends_on:
       - db
     networks:
@@ -26,7 +26,7 @@ services:
     ports:
       - "8080:80"
     volumes:
-      - .:/var/www/tezicare-api.tezi.co.ke
+      - .:/var/www/care-api.tezibusiness.com
       - ./docker/nginx/default.conf:/etc/nginx/conf.d/default.conf
     depends_on:
       - app
@@ -73,10 +73,10 @@ services:
   composer:
     image: composer:latest
     container_name: tezicare-composer
-    working_dir: /var/www/tezicare-api.tezi.co.ke
+    working_dir: /var/www/care-api.tezibusiness.com
     user: "${UID}:${GID}"
     volumes:
-      - .:/var/www/tezicare-api.tezi.co.ke
+      - .:/var/www/care-api.tezibusiness.com
     networks:
       - tezicare
 
